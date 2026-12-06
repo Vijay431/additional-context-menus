@@ -619,7 +619,7 @@
     "@babel/types": "^8.1.2",
     "@biomejs/biome": "2.6.7",
     "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/config-conventional": "^21.3.0",
     "@types/mocha": "10.0.10",
     "@types/node": "^24.19.2",
     "@types/vscode": "^1.111.0",
