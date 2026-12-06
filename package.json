@@ -615,7 +615,7 @@
     ]
   },
   "devDependencies": {
-    "@babel/parser": "^8.1.2",
+    "@babel/parser": "^8.1.5",
     "@babel/types": "^8.1.2",
     "@biomejs/biome": "2.6.7",
     "@commitlint/cli": "^21.2.4",
